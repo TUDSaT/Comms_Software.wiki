@@ -8,3 +8,4 @@ Active prototyping projects
 
 Installation tutorials
 * [GNUradio](https://github.com/TUDSaT/Comms_Software/wiki/GNUradio-installation)
+* [KiCAD](https://github.com/TUDSaT/Comms_Software/wiki/KiCAD-installation)
