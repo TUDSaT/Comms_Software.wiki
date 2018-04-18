@@ -1,6 +1,12 @@
 # GNU Radio installation guide
-> This will only work for Ubuntu 16.04!
+  
+If you want to avoid the awkward installation process, give the [Docker container by Artur Scholz](https://gitlab.com/artur-scholz/docker-gnuradio) a try!  
+> Hardware mapping is not complete yet!
+  
 
+------------------------------------------------------------
+## Installation procedure
+> This will only work for Ubuntu 16.04!
 Execute the following commands on a freshly installed system:
 ```
 sudo apt update && sudo apt upgrade -y
