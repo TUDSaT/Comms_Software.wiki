@@ -49,6 +49,19 @@ cmake ..
 make
 sudo make install
 sudo ldconfig
+sudo apt-get install libboost-all-dev swig
+git clone https://github.com/myriadrf/gr-limesdr
+cd gr-limesdr
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+sudo ldconfig
+```
+To use the gr-limesdr blocks you need the serialnumber of your LimeSDR which you can find out with the following command
+```
+LimeUtil --find
 ```
 
 ------------------------------------------------------------
